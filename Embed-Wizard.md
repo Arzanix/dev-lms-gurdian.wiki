@@ -25,7 +25,7 @@ Demo JSON Code
   "title": "Title Text",
   "description": "Description Text",
   "author": {
-    "name": "sar",
+    "name": "Author",
     "icon_url": "https://i.imgur.com/dQ04JAj.png"
   },
   "color": 53380,
